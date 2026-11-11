@@ -26,6 +26,7 @@ Nissan · Renault · Axa · Société Générale · Fnac Darty · Castorama · C
 ## 🛠 Outils & Langages
 
 JS/TS · Python · Next.js · Node.js · MongoDB · Postgres · Redis · Tailwind · Bash · Docker · Firebase · OVH · GitHub Actions · Vercel · Notion · OpenAI · Langchain
+Sur Github : 15 projets publics, 27 privés
 
 ## 🧰 Projets en vitrine
 
