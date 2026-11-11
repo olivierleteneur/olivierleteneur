@@ -21,7 +21,7 @@ Je suis Directeur Technique en solutions numériques, avec une expertise forte e
 
 ## 📌 Quelques références
 
-Nissan · Renault · Axa · Société Générale · Fnac Darty · Castorama · Cartier · McDonald’s · Essilor · Ma French Bank · La Banque Postale · Covéa
+Nissan · Renault · Axa · Société Générale · SNCF Connect · Pôle Emploi · Institut Français du Pétrole · EDF...
 
 ## 🛠 Outils & Langages
 
