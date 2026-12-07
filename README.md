@@ -26,13 +26,14 @@ Nissan · Renault · Axa · Société Générale · SNCF Connect · Pôle Emploi
 ## 🛠 Outils & Langages
 
 JS/TS · Python · Next.js · Node.js · MongoDB · Postgres · Redis · Tailwind · Bash · Docker · Firebase · OVH · GitHub Actions · Vercel · Notion · OpenAI · Langchain
-Sur Github : 15 projets publics, 27 privés
+
+Sur Github : 15 projets publics, 29 privés
 
 ## 🧰 Projets en vitrine
 
 | Projet | En bref |
 |---|---|
-| [git-toolbox](https://github.com/olivierleteneur/infra-python-gitToolbox) | CLI Python sans dépendance pour entretenir un dossier de dépôts git : mise à jour, comptage et nettoyage prudent des branches, audit des README. 56 tests sur de vrais dépôts, CI Linux et macOS |
+| [git-toolbox](https://github.com/olivierleteneur/infra-python-gitToolbox) | CLI Python sans dépendance pour entretenir un dossier de dépôts git : mise à jour, comptage et nettoyage prudent des branches, audit des README. 121 tests sur de vrais dépôts, CI Linux et macOS |
 | [Hydratation](https://github.com/olivierleteneur/products-application-hydratation) | Suivi de l'eau bue dans la journée en JavaScript natif, sans dépendance : logique testée avec `node:test` (dont stockage plein ou bloqué), compatible avec une CSP stricte, notifications via un service worker |
 | [Compliments · Responsible Digital](https://github.com/olivierleteneur/products-module-MMM-Compliments_ResponsibleDigital) | Conseils de sobriété numérique pour le module Compliments de MagicMirror², en français et en anglais, validés par des tests `node:test` |
 | [Templates de fichiers](https://github.com/olivierleteneur?tab=repositories&q=infra-template) | Modèles de départ pour Bash, KSH, Python, JavaScript, HTML, CSS, Markdown, YAML et Rust |
@@ -66,17 +67,19 @@ I’m a Technical Director for digital solutions, with deep expertise in digital
 
 ## 📌 A few references
 
-Nissan · Renault · Axa · Société Générale · Fnac Darty · Castorama · Cartier · McDonald’s · Essilor · Ma French Bank · La Banque Postale · Covéa
+Nissan · Renault · Axa · Société Générale · SNCF Connect · Pôle Emploi · Institut Français du Pétrole · EDF...
 
 ## 🛠 Tools & Languages
 
 JS/TS · Python · Next.js · Node.js · MongoDB · Postgres · Redis · Tailwind · Bash · Docker · Firebase · OVH · GitHub Actions · Vercel · Notion · OpenAI · Langchain
 
+On GitHub: 15 public projects, 29 private
+
 ## 🧰 Featured projects
 
 | Project | In short |
 |---|---|
-| [git-toolbox](https://github.com/olivierleteneur/infra-python-gitToolbox) | Dependency-free Python CLI to keep a folder of git repositories tidy: refresh, count and safely clean branches, audit READMEs. 56 tests against real repositories, CI on Linux and macOS |
+| [git-toolbox](https://github.com/olivierleteneur/infra-python-gitToolbox) | Dependency-free Python CLI to keep a folder of git repositories tidy: refresh, count and safely clean branches, audit READMEs. 121 tests against real repositories, CI on Linux and macOS |
 | [Hydration tracker](https://github.com/olivierleteneur/products-application-hydratation) | Daily water intake tracker in vanilla JavaScript, no dependency: logic tested with `node:test` (including full or blocked storage), strict-CSP compatible, notifications through a service worker |
 | [Compliments · Responsible Digital](https://github.com/olivierleteneur/products-module-MMM-Compliments_ResponsibleDigital) | Responsible digital tips for the MagicMirror² Compliments module, in English and French, checked by `node:test` tests |
 | [File templates](https://github.com/olivierleteneur?tab=repositories&q=infra-template) | Starter files for Bash, KSH, Python, JavaScript, HTML, CSS, Markdown, YAML and Rust |
