@@ -30,6 +30,7 @@ h3 { font-size: 22px; margin-bottom: 14px; }
 .hero h2 { font-size: 46px; }
 .hero .lead { font: 600 23px/1.3 var(--font-display); margin-top: 10px; max-width: 24ch; }
 .hero .muted { margin-top: 10px; max-width: 46ch; }
+.hero h2 + p:not([class]) { margin-top: 12px; max-width: 64ch; }
 .orbit { display: block; flex: none; width: 210px; height: 190px; }
 
 /* method and figures */
