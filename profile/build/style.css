@@ -1,0 +1,109 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Local extension of the charter tokens (charte/tokens.css). The metro line colours are borrowed
+   from both brands to tell six lines apart; each line also carries its name. */
+.readme {
+  --card: light-dark(var(--bg), var(--surface));
+  --inner: light-dark(var(--surface), var(--bg));
+  --l1: light-dark(#4C5FD5, #8E9CFF);
+  --l2: light-dark(#1F7A7D, #5CC4C0);
+  --l3: light-dark(#B4462F, #F29A86);
+  --l4: light-dark(#8A5A00, #F2D07A);
+  --l5: light-dark(#25694B, #6FCB9F);
+  --l6: var(--muted);
+  container-type: inline-size;
+  color: var(--ink);
+  font: 16px/1.5 var(--font-body);
+}
+h2, h3, .num { font-family: var(--font-display); font-weight: var(--weight-display);
+               letter-spacing: var(--tracking-display); line-height: 1.12; text-wrap: balance; }
+ul, ol { list-style: none; }
+em { font-style: normal; }
+i { font-style: normal; }
+.muted { color: var(--muted); }
+.link { color: var(--link); font-weight: 600; }
+.card { background: var(--card); border-radius: var(--radius); padding: 24px; }
+h3 { font-size: 22px; margin-bottom: 14px; }
+
+/* hero */
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 32px; }
+.hero h2 { font-size: 46px; }
+.hero .lead { font: 600 23px/1.3 var(--font-display); margin-top: 10px; max-width: 24ch; }
+.hero .muted { margin-top: 10px; max-width: 46ch; }
+.orbit { display: block; flex: none; width: 210px; height: 190px; }
+
+/* method and figures */
+.method { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+.steps li { display: flex; gap: 10px; }
+.steps .num { flex: none; width: 30px; height: 30px; border-radius: 999px; background: var(--accent);
+              color: var(--on-accent); display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.steps b { display: block; }
+.steps .muted { display: block; font-size: 15px; line-height: 1.4; }
+.stats { display: flex; flex-direction: column; justify-content: space-around; gap: 14px; }
+.stats .num { display: block; font-size: 44px; color: var(--link); }
+
+/* disciplines */
+.discs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.discs li { background: var(--inner); border-radius: var(--radius-sm); padding: 12px 14px; }
+.discs b { display: block; font: 600 16px var(--font-display); }
+.discs span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: var(--muted); }
+
+/* metro map */
+.map { display: block; width: 100%; font-family: var(--font-body); }
+.map path { fill: none; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.map .stop { fill: var(--inner); stroke-width: 4; }
+.map .trunk { stroke: var(--ink); stroke-width: 14; }
+.map .hub { fill: var(--inner); stroke: var(--ink); stroke-width: 4; }
+.map .end { fill: var(--inner); stroke: var(--ink); stroke-width: 6; }
+.map text { fill: var(--ink); stroke: none; font-size: 14px; }
+.map .lname { font: 600 16px var(--font-display); }
+.map .big { font: 600 17px var(--font-display); }
+.vmap { display: none; }
+.vmap > li { border-left: 8px solid var(--c); padding: 0 0 4px 18px; margin-bottom: 16px; }
+.vmap b { display: block; font: 600 18px var(--font-display); }
+.vmap span { display: block; position: relative; padding: 3px 0; font-size: 16px; }
+.dot { position: absolute; border-radius: 99px; background: var(--inner); }
+.vmap .dot { left: -29px; top: 8px; width: 14px; height: 14px; border: 3px solid var(--c); }
+
+/* method as a line */
+.direct { display: grid; grid-template-columns: repeat(4, 1fr); }
+.direct li { position: relative; border-top: 8px solid var(--accent); padding: 16px 14px 0 0; }
+.direct .dot { top: -14px; left: 0; width: 20px; height: 20px; border: 4px solid var(--accent); }
+.direct b { display: block; font: 600 18px var(--font-display); }
+.direct span { display: block; font-size: 15px; line-height: 1.4; color: var(--muted); }
+
+/* project cards and button */
+.projwrap { padding: 0 2px 8px; }
+.proj { height: 156px; padding: 20px; }
+.proj h3 { font-size: 21px; margin-bottom: 4px; }
+.proj p { font-size: 17px; line-height: 1.4; }
+.proj .link { display: block; margin-top: 8px; font-size: 15px; }
+.btnwrap { text-align: center; }
+.btn { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 600;
+       border-radius: var(--radius-btn); padding: 11px 18px; white-space: nowrap; }
+
+/* editorial headline */
+.edito { padding: 20px 0 8px; }
+.edito h2 { font-size: 66px; line-height: 1.04; max-width: 12ch; padding-bottom: 4px; }
+.edito em { display: inline-block; position: relative; }
+.edito em i { position: absolute; left: 0; right: 0; bottom: -1px; height: 9px; background: var(--accent-2); }
+.edito p { margin-top: 24px; max-width: 52ch; font-size: 20px; line-height: 1.45; }
+
+@container (max-width: 500px) {
+  .card { padding: 18px; }
+  .hero { flex-direction: column; align-items: flex-start; padding: 22px; }
+  .hero h2 { font-size: 34px; }
+  .hero .lead { font-size: 20px; }
+  .orbit { display: none; }
+  .method, .steps, .discs, .direct { grid-template-columns: 1fr; }
+  .stats { flex-direction: row; }
+  .stats .num { font-size: 34px; }
+  .map { display: none; }
+  .vmap { display: block; }
+  .direct li { border-top: 0; border-left: 8px solid var(--accent); padding: 0 0 16px 18px; }
+  .direct .dot { top: 2px; left: -14px; }
+  .edito h2 { font-size: 42px; }
+  .edito em i { height: 6px; }
+  .edito p { font-size: 18px; }
+}
